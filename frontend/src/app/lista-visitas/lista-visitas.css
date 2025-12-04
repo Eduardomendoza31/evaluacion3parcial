@@ -1,0 +1,12 @@
+.lista-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.visita-item {
+  background: #e9eef3;
+  padding: 12px;
+  border-radius: 8px;
+  border-left: 5px solid #007bff;
+}

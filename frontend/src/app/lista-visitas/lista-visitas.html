@@ -1,0 +1,11 @@
+<div class="container">
+  <div class="card">
+    <h2>Lista de visitas</h2>
+
+    <div class="lista-container">
+      <div class="visita-item" *ngFor="let v of visitas">
+        <strong>{{ v.nombre }}</strong> — {{ v.motivo }}
+      </div>
+    </div>
+  </div>
+</div>

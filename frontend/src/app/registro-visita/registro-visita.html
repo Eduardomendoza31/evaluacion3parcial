@@ -1,0 +1,20 @@
+<div class="container">
+  <div class="card">
+    <h3>Registrar nueva visita</h3>
+
+    <form class="form-registro" (ngSubmit)="registrarVisita()">
+      <label>Nombre del visitante:</label>
+      <input [(ngModel)]="nombre" name="nombre" required>
+
+      <label>Motivo de la visita:</label>
+      <input [(ngModel)]="motivo" name="motivo" required>
+
+      <button type="submit">Guardar</button>
+    </form>
+
+    <p *ngIf="mensaje" class="mensaje-ok" style="margin-top: 10px;">
+      {{ mensaje }}
+    </p>
+  </div>
+</div>
+

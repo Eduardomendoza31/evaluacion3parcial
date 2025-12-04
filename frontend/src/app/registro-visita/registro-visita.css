@@ -1,0 +1,14 @@
+.form-registro {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-registro label {
+  font-weight: 600;
+}
+
+.form-registro button {
+  width: 150px;
+  align-self: flex-end;
+}
